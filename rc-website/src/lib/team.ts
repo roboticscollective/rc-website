@@ -10,14 +10,33 @@ export interface TeamMember {
 export const leadership: TeamMember[] = [
   {
     name: "Amine Kharrat",
-    role: "Initiator and Co-Founder",
+    role: "Founder",
     image: "/team/amine-kharrat.webp",
+    linkedin: "https://www.linkedin.com/in/aminekharrat/",
   },
-  { name: "Karim Siala", role: "Co-Founder", image: "/team/karim-siala.webp" },
+  {
+    name: "Karim Siala",
+    role: "Founder",
+    image: "/team/karim-siala.webp",
+    linkedin: "https://www.linkedin.com/in/karim-siala/",
+  },
   {
     name: "Siddarth S. Pillai",
-    role: "Technical Projects Lead",
+    role: "Founder",
     image: "/team/siddarth-pillai.webp",
+    linkedin: "https://www.linkedin.com/in/siddarthspillai/",
+  },
+  {
+    name: "Eric Guntermann",
+    role: "Core Team",
+    image: "/team/eric-guntermann.webp",
+    linkedin: "https://www.linkedin.com/in/eric-guntermann-947350229/",
+  },
+  {
+    name: "Samyak Jain",
+    role: "Core Team",
+    image: "/team/samyak-jain.webp",
+    linkedin: "https://www.linkedin.com/in/samyakjain999/",
   },
 ];
 
