@@ -71,9 +71,9 @@ const de = {
     manyMore: "Und viele mehr",
     joinTeam: "Beitreten →",
     roles: {
-      "Initiator and Co-Founder": "Initiator und Mitgründer",
-      "Co-Founder": "Mitgründer",
-      "Technical Projects Lead": "Leitung technische Projekte",
+      Founder: "Gründer",
+      "Core Team": "Kernteam",
+      Member: "Mitglied",
     } as Record<string, string>,
   },
   nextEvent: {
